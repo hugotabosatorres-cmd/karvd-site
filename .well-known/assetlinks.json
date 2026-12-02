@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hugotorres.karvd",
+      "sha256_cert_fingerprints": [
+        "88:8D:8E:0B:E2:2C:90:79:7D:63:DB:70:2F:C9:D1:14:C3:5D:5C:F5:A4:14:ED:21:2A:82:EE:43:6C:8F:0F:E5"
+      ]
+    }
+  }
+]
