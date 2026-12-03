@@ -5,6 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.hugotorres.karvd",
       "sha256_cert_fingerprints": [
+        "07:5A:F2:A6:88:3F:B8:81:F7:E5:31:E7:FE:8B:89:55:2A:EF:16:17:DB:A7:AD:BB:D1:D0:51:AD:9C:D0:D3:3D",
+        "80:47:B3:B5:B8:16:34:CE:BD:CF:65:A0:E6:A5:9E:A1:20:51:71:7C:69:DE:1A:06:C2:26:3E:2E:20:05:43:87",
         "88:8D:8E:0B:E2:2C:90:79:7D:63:DB:70:2F:C9:D1:14:C3:5D:5C:F5:A4:14:ED:21:2A:82:EE:43:6C:8F:0F:E5"
       ]
     }
