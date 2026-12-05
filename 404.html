@@ -16,9 +16,11 @@
 <div id="invite" hidden>
 <h1>You&rsquo;ve been invited to karvd</h1>
 <p>A friend has invited you to join them on karvd, a training, nutrition and coaching app.</p>
-<p id="get-wrap" class="center" hidden><a id="get-btn" class="btn" href="#">Get karvd</a></p>
+<p id="get-wrap" class="center" hidden><a id="get-btn" class="btn" href="#">Join the karvd iPhone beta</a></p>
+<p id="get-after" class="meta" hidden>karvd is in beta on TestFlight, Apple&rsquo;s app for testing apps. Once karvd is installed, tap your invite link again to join your friend.</p>
 <p id="private-note" hidden>karvd is in private testing; ask the person who invited you for the test link.</p>
-<p class="meta">Already have karvd? Open this link on your iPhone.</p>
+<p id="android-note" hidden>karvd for Android is in private testing. Ask the person who invited you to add you as a tester.</p>
+<p class="meta">Already have karvd? Open this link on your phone.</p>
 </div>
 <div id="missing" hidden>
 <h1>Page not found</h1>
@@ -27,15 +29,19 @@
 </div>
 <noscript><h1>Page not found</h1><p><a href="/index.html">Go to the karvd home page</a></p></noscript>
 <script>
-const GET_APP_URL = "";
+// Beta: the TestFlight group "Shared via link" (counts who joined this way). At App Store review, switch to the store page: docs/launch/launch-day-checklist.md row 11.
+const GET_APP_URL = "https://testflight.apple.com/join/yuve6R5g";
 (function () {
   var isInvite = location.pathname.indexOf("/i/") === 0;
   document.getElementById(isInvite ? "invite" : "missing").hidden = false;
   if (isInvite) {
-    if (GET_APP_URL) {
+    if (/Android/i.test(navigator.userAgent)) {
+      document.getElementById("android-note").hidden = false;
+    } else if (GET_APP_URL) {
       var b = document.getElementById("get-btn");
       b.href = GET_APP_URL;
       document.getElementById("get-wrap").hidden = false;
+      document.getElementById("get-after").hidden = false;
     } else {
       document.getElementById("private-note").hidden = false;
     }
